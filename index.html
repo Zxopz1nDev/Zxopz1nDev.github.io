@@ -25,6 +25,22 @@
       line-height: 1.5;
       letter-spacing: 0.01em;
     }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: url("Background.jpeg") center / cover no-repeat;
+      filter: blur(10px);
+      transform: scale(1.1);
+      z-index: -2;
+    }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 5, 6, 0.45);
+      z-index: -1;
+    }
     .wrap { width: min(1180px, 94vw); margin: 0 auto; padding: 3rem 0 4rem; }
     .section { margin-bottom: 3.5rem; padding: 1.2rem 1.4rem; border: 1px solid var(--border); border-radius: 16px; background: linear-gradient(180deg, rgba(40, 15, 65,.45), rgba(10,7,14,.8)); box-shadow: var(--shadow); }
     .panel-title { font-size: clamp(1.2rem, 2vw, 1.35rem); color: var(--muted); margin: 0 0 .75rem; text-transform: uppercase; letter-spacing: .16em; }
@@ -38,7 +54,7 @@
     .hero-grid { margin-top: .85rem; display: flex; flex-wrap: wrap; gap: .75rem; }
     .btn { display: inline-flex; align-items: center; justify-content: center; background: linear-gradient(120deg, var(--accent), var(--accent2)); color: #fff; border: none; padding: .72rem 1.16rem; border-radius: 999px; text-decoration: none; font-size: 0.96rem; font-weight: 600; transition: transform .2s ease, box-shadow .2s ease; box-shadow: 0 8px 20px rgba(168, 59, 255, .45); }
     .btn:hover { transform: translateY(-2px) scale(1.01); box-shadow: 0 14px 26px rgba(216, 107, 255, .55); }
-    .grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+    .grid { display: grid; gap: 1.1rem; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); }
     .filters { display: flex; flex-wrap: wrap; gap: .55rem; margin-bottom: 1.1rem; }
     .filter-btn { background: rgba(12, 8, 18, .9); color: var(--muted); border: 1px solid var(--border); padding: .5rem 1rem; border-radius: 999px; font-size: .88rem; font-weight: 600; letter-spacing: .02em; cursor: pointer; transition: color .2s ease, border-color .2s ease, box-shadow .2s ease, transform .2s ease; }
     .filter-btn:hover { color: var(--text); border-color: rgba(216, 107, 255, .5); }
@@ -92,7 +108,7 @@
           </ul>
         </div>
         <div class="card">
-          <strong>Starting Price:</strong> $10 USD / 3000 Robux
+          <strong>Starting Price:</strong> $10 USD / 2500 Robux
           <p class="subtext">Price may increase depending on animation complexity.</p>
           <p><em>Final price depends on the difficulty and details of the animation.</em></p>
         </div>
@@ -118,55 +134,43 @@
       </div>
       <div class="grid" id="video-grid">
         <article class="video-card" data-cat="r6">
-          <iframe src="https://streamable.com/e/vkqlwf?autoplay=1&loop=1&muted=1&controls=0" allow="autoplay; fullscreen; encrypted-media" allowfullscreen loading="lazy"></iframe>
+          <video src="Videos/BackDashAnimation.mp4" autoplay loop muted playsinline></video>
           <div class="video-title">Back Dash (R6)</div>
         </article>
         <article class="video-card" data-cat="r6">
-          <iframe src="https://streamable.com/e/udrbms?autoplay=1&loop=1&muted=1&controls=0" allow="autoplay; fullscreen; encrypted-media" allowfullscreen loading="lazy"></iframe>
+          <video src="Videos/SharinganCutscene.mp4" autoplay loop muted playsinline></video>
           <div class="video-title">Sharingan Cutscene (R6)</div>
         </article>
         <article class="video-card" data-cat="custom">
-          <iframe src="https://streamable.com/e/16vl9n?autoplay=1&loop=1&muted=1&controls=0" allow="autoplay; fullscreen; encrypted-media" allowfullscreen loading="lazy"></iframe>
+          <video src="Videos/MahoragaAnimation.mp4" autoplay loop muted playsinline></video>
           <div class="video-title">Mahoraga Animation (Custom Rig)</div>
         </article>
-        <article class="video-card" data-cat="r6">
-          <iframe src="https://streamable.com/e/ms0mmj?autoplay=1&loop=1&muted=1&controls=0" allow="autoplay; fullscreen; encrypted-media" allowfullscreen loading="lazy"></iframe>
-          <div class="video-title">Idle Animation (R6)</div>
-        </article>
         <article class="video-card" data-cat="custom">
-          <iframe src="https://streamable.com/e/als6pu?autoplay=1&loop=1&muted=1&controls=0" allow="autoplay; fullscreen; encrypted-media" allowfullscreen loading="lazy"></iframe>
+          <video src="Videos/MonsterWalk.mp4" autoplay loop muted playsinline></video>
           <div class="video-title">Monster Rig Walk</div>
         </article>
         <article class="video-card" data-cat="r6">
-          <iframe src="https://streamable.com/e/71s284?autoplay=1&loop=1&muted=1&controls=0" allow="autoplay; fullscreen; encrypted-media" allowfullscreen loading="lazy"></iframe>
-          <div class="video-title">Walk Animation (R6)</div>
-        </article>
-        <article class="video-card" data-cat="custom">
-          <iframe src="https://streamable.com/e/bkueqi?autoplay=1&loop=1&muted=1&controls=0" allow="autoplay; fullscreen; encrypted-media" allowfullscreen loading="lazy"></iframe>
-          <div class="video-title">Monster Rig Idle</div>
-        </article>
-        <article class="video-card" data-cat="r6">
-          <iframe src="https://streamable.com/e/8sl2fg?autoplay=1&loop=1&muted=1&controls=0" allow="autoplay; fullscreen; encrypted-media" allowfullscreen loading="lazy"></iframe>
+          <video src="Videos/NpcIdle.mp4" autoplay loop muted playsinline></video>
           <div class="video-title">Npc Idle Variant</div>
         </article>
         <article class="video-card" data-cat="r6">
-          <iframe src="https://streamable.com/e/47zgd3?autoplay=1&loop=1&muted=1&controls=0" allow="autoplay; fullscreen; encrypted-media" allowfullscreen loading="lazy"></iframe>
+          <video src="Videos/RimuruIdle.mp4" autoplay loop muted playsinline></video>
           <div class="video-title">Rimuru Idle</div>
         </article>
         <article class="video-card" data-cat="r15">
-          <iframe src="https://streamable.com/e/o1ghs7?autoplay=1&loop=1&muted=1&controls=0" allow="autoplay; fullscreen; encrypted-media" allowfullscreen loading="lazy"></iframe>
+          <video src="Videos/EmoteAnimation.mp4" autoplay loop muted playsinline></video>
           <div class="video-title">Emote Animation (R15)</div>
         </article>
-        <article class="video-card" data-cat="r6">
-          <iframe src="https://streamable.com/e/xfx2nc?autoplay=1&loop=1&muted=1&controls=0" allow="autoplay; fullscreen; encrypted-media" allowfullscreen loading="lazy"></iframe>
-          <div class="video-title">Float Animation (R6)</div>
+        <article class="video-card" data-cat="r15">
+          <video src="Videos/EquipGun.mp4" autoplay loop muted playsinline></video>
+          <div class="video-title">Equip Gun (R15)</div>
+        </article>
+        <article class="video-card" data-cat="r15">
+          <video src="Videos/ReloadGun.mp4" autoplay loop muted playsinline></video>
+          <div class="video-title">Reload Gun (R15)</div>
         </article>
         <article class="video-card" data-cat="r6">
-          <iframe src="https://streamable.com/e/3wq5dh?autoplay=1&loop=1&muted=1&controls=0" allow="autoplay; fullscreen; encrypted-media" allowfullscreen loading="lazy"></iframe>
-          <div class="video-title">Swimming Animation (R6)</div>
-        </article>
-        <article class="video-card" data-cat="r6">
-          <iframe src="https://streamable.com/e/z512wx?autoplay=1&loop=1&muted=1&controls=0" allow="autoplay; fullscreen; encrypted-media" allowfullscreen loading="lazy"></iframe>
+          <video src="Videos/RunAnimation.mp4" autoplay loop muted playsinline></video>
           <div class="video-title">Run Animation (R6)</div>
         </article>
       </div>
